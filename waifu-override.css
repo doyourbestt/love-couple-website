@@ -1,0 +1,71 @@
+/* Live2D 看板娘样式覆盖
+   该文件在 waifu.css 之后加载，确保优先级高于官方样式 */
+
+/* 提升层级 + 定位到右下角 */
+#waifu {
+  z-index: 60;
+  left: auto;
+  right: 0;
+  bottom: -500px;
+  width: auto;
+}
+#waifu.waifu-active {
+  bottom: 0;
+}
+
+/* 手机端缩小模型 */
+#live2d {
+  width: 200px;
+  height: 200px;
+}
+
+/* 工具按钮：粉色系，垂直排列在角色左侧 */
+#waifu-tool {
+  right: auto;
+  left: -6px;
+  top: 55px;
+  gap: 8px;
+}
+#waifu-tool svg {
+  fill: #ff6b6b;
+  height: 24px;
+}
+#waifu-tool svg:hover {
+  fill: #ff4d4d;
+}
+
+/* 对话气泡：粉色玻璃拟态 */
+#waifu-tips {
+  background-color: rgba(255, 240, 245, 0.94);
+  border: 1px solid rgba(255, 182, 193, 0.85);
+  border-radius: 14px;
+  box-shadow: 0 6px 20px 2px rgba(255, 107, 107, 0.18);
+  color: #6b3f4a;
+  font-size: 13px;
+  line-height: 22px;
+  margin: -26px 10px;
+  min-height: 60px;
+  padding: 8px 12px;
+  width: 200px;
+}
+#waifu-tips span {
+  color: #ff6b6b;
+}
+
+/* 折叠按钮：贴右边缘，粉色 */
+#waifu-toggle {
+  background-color: #ff6b6b;
+  bottom: 96px;
+  left: auto;
+  right: 0;
+  margin-left: 0;
+  margin-right: -50px;
+  border-radius: 8px 0 0 8px;
+  transition: margin-right 0.4s ease-in-out;
+}
+#waifu-toggle.waifu-toggle-active {
+  margin-right: -34px;
+}
+#waifu-toggle.waifu-toggle-active:hover {
+  margin-right: -20px;
+}
