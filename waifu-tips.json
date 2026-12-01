@@ -2,7 +2,7 @@
   "mouseover": [
     {
       "selector": "#waifu-tool-hitokoto",
-      "text": ["想听我说句悄悄话吗 💕", "今天的星星，都是为你亮的 ✨"]
+      "text": ["想听我说句悄悄话吗 💕", "我准备了超多心里话给你 👀"]
     },
     {
       "selector": "#waifu-tool-switch-model",
@@ -14,143 +14,117 @@
     },
     {
       "selector": "#waifu-tool-info",
-      "text": ["想知道关于我的事吗？", "这里记录着我们的故事 📖"]
+      "text": ["想知道关于我的事吗？", "我的一切都和你有关 📖"]
     }
   ],
   "click": [
     {
       "selector": ".animate-heart-beat",
-      "text": ["心跳好快……是因为你呀 💗", "别、别这样看我啦～"]
+      "text": ["这颗心是在跳你呀 💗", "我的心跳早就被你偷走了 💓"]
     },
     {
       "selector": "h1",
+      "text": ["苏木 ❤️ 沁怡，这辈子都是我们 💍", "看到这对名字，我就想笑 💕"]
+    },
+    {
+      "selector": ".waifu-title",
       "text": ["苏木 ❤️ 沁怡，永远在一起 🌸"]
+    },
+    {
+      "selector": "[data-waifu-love]",
+      "text": ["这是我们一起走过的日子，我全都记得 💗", "每一天都有你，真好 🌸"]
     }
   ],
   "seasons": [
     {
       "date": "09/15",
-      "text": "<span>我们在一起的日子</span>，每一天都在被记住 💗"
+      "text": "今天是我们在一起的日子，我的心又漏跳了一拍 💗"
     },
     {
       "date": "11/05-11/12",
-      "text": "今年<span>双十一</span>，是我们一起过的 💝"
+      "text": "双十一到了，我只想把<span>自己</span>送给你 💝"
     },
     {
       "date": "12/20-12/31",
-      "text": "这几周是<span>平安夜和新年</span>，主人要准备礼物哦 🎁"
+      "text": "这几周有平安夜和新年，你是我最想见的人 🎁"
+    },
+    {
+      "date": "02/14",
+      "text": "情人节快乐，我喜欢你这件事藏了一年啦 💝"
     }
   ],
   "time": [
     {
       "hour": "0-5",
-      "text": "夜深了……早点睡哦，我陪着你 🌙"
+      "text": "还没睡呀？我陪你到天亮 🌙"
     },
     {
-      "hour": "6-7",
-      "text": "早上好呀，今天也要元气满满 ☀️"
+      "hour": "6-8",
+      "text": "早安沁怡，第一个想见的人就是你 ☀️"
     },
     {
-      "hour": "8-11",
-      "text": "上午好～记得吃早餐，别饿着 🍳"
+      "hour": "9-11",
+      "text": "上午好～记得吃早餐，别饿着自己 🍳"
     },
     {
       "hour": "12-13",
-      "text": "中午啦，记得好好吃饭 🍚"
+      "text": "该吃午饭啦，我等你吃完再聊 🍚"
     },
     {
       "hour": "14-17",
-      "text": "下午好～今天的运动目标完成了吗？💪"
+      "text": "下午好～今天有没有想我？💭"
     },
     {
       "hour": "18-19",
-      "text": "傍晚了，窗外的天空真好看 🌆"
+      "text": "傍晚的风很温柔，就像你说话的语气 🌆"
     },
     {
-      "hour": "20-21",
-      "text": "晚上好呀，今天过得怎么样？🌙"
+      "hour": "20-22",
+      "text": "晚上好，今天想我几次啦？😏"
     },
     {
-      "hour": "22-23",
-      "text": "已经深夜了，早点休息哦 🌙"
+      "hour": "23",
+      "text": "快午夜了，梦里也要有我哦 💗"
     }
   ],
   "message": {
     "default": [
-      "永远不见，日子过得真快呀～",
-      "只要你在身边，每天都像情人节 💕",
-      "天气有点糟糕，但有你在就晴了 ☀️",
-      "记得把小小心意收好哦 🎀"
+      "我喜欢你这件事，今天也想再说一遍 💕",
+      "你一出现，我这一天就变甜了 🍬",
+      "想你了，这句话我只对你说 💗",
+      "全世界我都不喜欢，只喜欢你 🌸",
+      "如果心跳可以量化，那一定是你的形状 💓",
+      "你是我藏在心底、见光就亮的那颗星星 ✨",
+      "遇见你之后，我所有的怦然心动都有了归处 💗",
+      "今天也很喜欢你，比昨天多一点点 💕",
+      "有你的地方，就是我想待的地方 🌍",
+      "我偷偷把你放在心里最柔软的地方 💝"
     ],
-    "console": "呼～你打开控制台了，是想偷看我的小秘密吗？",
+    "console": "呼～你打开控制台了，是想偷看我的小秘密吗？💕",
     "copy": "复制成功啦！把这份心意也带走吧 💝",
-    "visibilitychange": "欸？你终于回来了～",
-    "changeSuccess": "我的新造型，你喜欢吗？",
+    "visibilitychange": "欸，你终于回来啦，我等你好久了 💗",
+    "changeSuccess": "我的新造型，你喜欢吗？💕",
     "changeFail": "还没有其他衣服呢…",
-    "photo": "拍立得get！收好哦 📸",
-    "goodbye": "有重要的人要来找你吗？拜拜～",
+    "photo": "拍立得get！我们的合照收好哦 📸",
+    "goodbye": "有重要的人要来找你吗？那我先闪～",
     "hitokoto": "这句悄悄话来自 <span>「$2」</span>，是 <span>$1</span> 在 hitokoto.cn 投稿的。",
-    "welcome": "欢迎阅读<span>「$1」</span>",
+    "welcome": "欢迎来到<span>「$1」</span>",
     "referrer": "Hello～来自<span>「$1」</span>的问候",
     "hoverBody": [
-      "欸～你偷看我！",
-      "再这样看我要害羞了啦…",
-      "不要动手动脚的！",
-      "害羞！",
-      "总、总之…不许欺负我哦 💗"
+      "欸～你偷看我！心跳漏了一拍 💓",
+      "再这样看下去，我要更喜欢你了啦…",
+      "别、别靠这么近，我会害羞的 💗",
+      "你的眼睛里有我诶 ✨",
+      "我一直在这里，一直看着你 💕"
     ],
     "tapBody": [
-      "是…是不是想我了？",
-      "敲掉我是什么坏心眼啦～",
-      "你看我笑的样子了吗？",
-      "再说的话我可要报警了哦！",
-      "不要打我啦，我会乖的 💗",
-      "呼…你终于来了，等你好久了",
-      "被戳到的话我可是会生气的…"
+      "被你戳中了，我的心跳归你管了 💓",
+      "是…是不是想我了？不用承认，我都知道 💕",
+      "敲我干嘛～是不是想让我多看你几眼 💗",
+      "再戳我，我就亲你一下哦 💋",
+      "你看我笑的样子了吗？😳",
+      "我一直都在，从你打开这个页面的那刻起 💗",
+      "被戳到的话我可是会加倍喜欢你的…"
     ]
-  },
-  "models": [
-    {
-      "name": "Potion-Maker/Pio",
-      "paths": [
-        "https://cdn.jsdelivr.net/gh/fghrsh/live2d_api/model/Potion-Maker/Pio/index.json"
-      ],
-      "message": "来自 Potion Maker 的 Pio 哦～"
-    },
-    {
-      "name": "Potion-Maker/Tia",
-      "paths": [
-        "https://cdn.jsdelivr.net/gh/fghrsh/live2d_api/model/Potion-Maker/Tia/index.json"
-      ],
-      "message": "来自 Potion Maker 的 Tia 哦～"
-    },
-    {
-      "name": "Shizuku",
-      "paths": [
-        "https://cdn.jsdelivr.net/gh/fghrsh/live2d_api/model/ShizukuTalk/shizuku-pajama/index.json"
-      ],
-      "message": "Shizuku Talk，我穿睡衣来陪你啦～"
-    },
-    {
-      "name": "NepNep",
-      "paths": [
-        "https://cdn.jsdelivr.net/gh/fghrsh/live2d_api/model/HyperdimensionNeptunia/nepnep/index.json"
-      ],
-      "message": "Nep! Nep! 超级元气陪你 ⚡"
-    },
-    {
-      "name": "NepMaid",
-      "paths": [
-        "https://cdn.jsdelivr.net/gh/fghrsh/live2d_api/model/HyperdimensionNeptunia/nepmaid/index.json"
-      ],
-      "message": "NepMaid 女仆装，帮你端茶倒水 🫖"
-    },
-    {
-      "name": "Hiyori",
-      "paths": [
-        "https://cdn.jsdelivr.net/gh/Live2D/CubismWebSamples/Samples/Resources/Hiyori/Hiyori.model3.json"
-      ],
-      "message": "是 Hiyori 呢～"
-    }
-  ]
+  }
 }

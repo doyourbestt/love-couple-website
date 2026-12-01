@@ -43,10 +43,10 @@
   color: #6b3f4a;
   font-size: 13px;
   line-height: 22px;
-  margin: -26px 10px;
+  margin: -30px 4px 0 12px;
   min-height: 60px;
   padding: 8px 12px;
-  width: 200px;
+  width: 176px;
 }
 #waifu-tips span {
   color: #ff6b6b;
@@ -68,4 +68,36 @@
 }
 #waifu-toggle.waifu-toggle-active:hover {
   margin-right: -20px;
+}
+
+/* 主动说话开关按钮：贴在角色右侧工具栏上方 */
+#waifu-auto-talk {
+  position: fixed;
+  right: 12px;
+  bottom: 316px;
+  z-index: 61;
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 240, 245, 0.94);
+  border: 1px solid rgba(255, 182, 193, 0.85);
+  box-shadow: 0 4px 12px 2px rgba(255, 107, 107, 0.18);
+  color: #ff6b6b;
+  cursor: pointer;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+#waifu-auto-talk:active {
+  transform: scale(0.9);
+}
+#waifu-auto-talk.waifu-auto-talk-off {
+  color: #b9a6ad;
+  background-color: rgba(245, 240, 243, 0.9);
+}
+#waifu-auto-talk svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
 }
